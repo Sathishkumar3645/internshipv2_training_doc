@@ -1,0 +1,12 @@
+# Day 2 - GenAI internship
+python-dotenv
+openai
+groq
+boto3
+numpy
+pandas
+matplotlib
+ipykernel
+
+# Optional: free open-source embeddings on your laptop (large download, ~500 MB)
+# sentence-transformers
